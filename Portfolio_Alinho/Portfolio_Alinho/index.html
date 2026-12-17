@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO essentiel -->
+  <title>ALI OUATTARA | Portfolio professionnel – Licence 3 Sciences informatiques</title>
+  <meta name="description" content="Portfolio d'ALI OUATTARA, étudiant en Licence 3 de Sciences informatiques : parcours, compétences (MATLAB, SQL, C, HTML, CSS, JavaScript), certifications et projets.">
+  <meta name="author" content="ALI OUATTARA">
+  <meta name="theme-color" content="#050b1f">
+
+  <!-- Aperçu lors d'un partage de lien -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ALI OUATTARA | Portfolio professionnel">
+  <meta property="og:description" content="Étudiant en Licence 3 de Sciences informatiques. Découvrez mon parcours, mes compétences et mes certifications.">
+  <meta property="og:image" content="assets/images/ma-photo.jpg">
+
+  <!-- Polices (optionnel : le site reste lisible sans connexion grâce aux polices de secours du CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Lien d'accessibilité : permet aux utilisateurs du clavier d'aller directement au contenu -->
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- Barre de progression du défilement (pilotée par JavaScript) -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#accueil" class="navbar__logo" aria-label="ALI OUATTARA – retour à l'accueil">
+        <span class="navbar__logo-mark">AO</span>
+        <span class="navbar__logo-text">ALI OUATTARA</span>
+      </a>
+
+      <button class="navbar__toggle" id="menu-toggle" type="button"
+              aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+
+      <nav class="navbar__menu" id="nav-menu" aria-label="Navigation principale">
+        <ul class="navbar__list">
+          <li><a class="nav-link" href="#accueil">Accueil</a></li>
+          <li><a class="nav-link" href="#a-propos">À propos</a></li>
+          <li><a class="nav-link" href="#parcours">Parcours</a></li>
+          <li><a class="nav-link" href="#competences">Compétences</a></li>
+          <li><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li><a class="nav-link" href="#projets">Projets</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="accueil" aria-labelledby="hero-titre">
+      <div class="hero__glow hero__glow--blue" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--red" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+
+        <!-- Colonne gauche : texte -->
+        <div class="hero__content">
+          <p class="eyebrow reveal">PORTFOLIO PROFESSIONNEL | 2026</p>
+          <h1 class="hero__name reveal" id="hero-titre">ALI OUATTARA</h1>
+          <p class="hero__role reveal">Étudiant en Licence 3 de Sciences informatiques</p>
+          <p class="hero__intro reveal">
+            Passionné par la programmation et les bases de données, je développe
+            mes compétences avec rigueur et curiosité, et je construis
+            pas à pas mes premiers projets web.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a href="#parcours" class="btn btn--primary">Découvrir mon parcours</a>
+            <a href="#contact" class="btn btn--ghost">Me contacter</a>
+          </div>
+
+          <ul class="chips reveal" aria-label="Domaines d'intérêt">
+            <li>Développement logiciel</li>
+            <li>Bases de données</li>
+            <li>Intelligence artificielle</li>
+            <li>Cybersécurité</li>
+            <li>Réseaux</li>
+          </ul>
+        </div>
+
+        <!-- Colonne droite : photographie -->
+        <div class="hero__visual reveal">
+          <div class="photo-frame" id="photo-frame">
+            <!--
+              ★ POUR CHANGER TA PHOTO : remplace le fichier assets/images/ma-photo.jpg
+                (ou modifie simplement le chemin dans l'attribut src ci-dessous).
+              Format conseillé : portrait, 800 x 1000 px minimum, JPG optimisé.
+            -->
+            <img src="assets/images/ma-photo.jpg"
+                 alt="Portrait professionnel d'ALI OUATTARA"
+                 width="800" height="1000"
+                 data-placeholder>
+            <!-- Affiché automatiquement si la photo est introuvable -->
+            <div class="photo-frame__empty" aria-hidden="true">
+              <span>Ajoute ta photo ici</span>
+              <small>assets/images/ma-photo.jpg</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= À PROPOS ================= -->
+    <section class="section" id="a-propos" aria-labelledby="apropos-titre">
+      <div class="container about">
+        <div class="section__head reveal">
+          <p class="eyebrow">À propos</p>
+          <h2 class="section__title" id="apropos-titre">Un parcours guidé par la curiosité</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              Après avoir suivi le tronc commun Mathématiques-Informatique en
+              Licence 1 et Licence 2, je poursuis aujourd'hui ma formation en
+              Licence 3 de Sciences informatiques.
+            </p>
+            <p>
+              Mon parcours m'a donné de solides bases en algorithmique et en
+              programmation. J'aime comprendre comment les choses fonctionnent,
+              relever des défis techniques et transformer une idée en solution concrète.
+            </p>
+            <p>
+              Je cherche à développer continuellement mes compétences, à
+              apprendre au contact de projets réels et à progresser aux côtés
+              de personnes passionnées par l'informatique.
+            </p>
+          </div>
+
+          <aside class="about__card glass reveal" aria-label="En bref">
+            <h3>En bref</h3>
+            <dl class="facts">
+              <div><dt>Formation</dt><dd>Licence 3 – Sciences informatiques</dd></div>
+              <div><dt>Base</dt><dd>Mathématiques-Informatique (L1, L2)</dd></div>
+              <div><dt>Certifications</dt><dd>MATLAB, Cisco</dd></div>
+              <div><dt>Disponibilité</dt><dd><span class="status"><span class="status__dot"></span>Ouvert aux opportunités</span></dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PARCOURS ================= -->
+    <section class="section" id="parcours" aria-labelledby="parcours-titre">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Parcours académique</p>
+          <h2 class="section__title" id="parcours-titre">Ma formation, étape par étape</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card glass">
+              <p class="timeline__level">Licence 1</p>
+              <h3>Tronc commun Mathématiques-Informatique</h3>
+              <p>Premières bases en mathématiques, algorithmique et programmation.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card glass">
+              <p class="timeline__level">Licence 2</p>
+              <h3>Tronc commun Mathématiques-Informatique</h3>
+              <p>Approfondissement de la formation scientifique et informatique.</p>
+            </div>
+          </li>
+          <li class="timeline__item timeline__item--current reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card glass">
+              <p class="timeline__level">Licence 3 <span class="badge badge--green">En cours</span></p>
+              <h3>Sciences informatiques</h3>
+              <p>Spécialisation en informatique : formation actuelle.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= COMPÉTENCES ================= -->
+    <section class="section" id="competences" aria-labelledby="competences-titre">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Compétences techniques</p>
+          <h2 class="section__title" id="competences-titre">Les outils que j'utilise</h2>
+        </div>
+
+        <ul class="cards cards--skills">
+          <li class="card skill glass reveal">
+            <span class="skill__icon" aria-hidden="true">MAT</span>
+            <h3>MATLAB</h3>
+            <p>Connaissance du langage MATLAB et visualisation de différents signaux.</p>
+            <span class="tag">Calcul &amp; signaux</span>
+          </li>
+          <li class="card skill glass reveal">
+            <span class="skill__icon" aria-hidden="true">SQL</span>
+            <h3>SQL</h3>
+            <p>Bonne maîtrise du langage SQL et des fondamentaux de la gestion des bases de données.</p>
+            <span class="tag">Bases de données</span>
+          </li>
+          <li class="card skill glass reveal">
+            <span class="skill__icon" aria-hidden="true">C</span>
+            <h3>Langage C</h3>
+            <p>Très bonnes bases en programmation et en algorithmique.</p>
+            <span class="tag">Programmation</span>
+          </li>
+          <li class="card skill glass reveal">
+            <span class="skill__icon" aria-hidden="true">H5</span>
+            <h3>HTML5</h3>
+            <p>Création et structuration de pages web.</p>
+            <span class="tag">Développement web</span>
+          </li>
+          <li class="card skill glass reveal">
+            <span class="skill__icon" aria-hidden="true">C3</span>
+            <h3>CSS3</h3>
+            <p>Mise en forme et conception d'interfaces web.</p>
+            <span class="tag">Développement web</span>
+          </li>
+          <li class="card skill glass reveal">
+            <span class="skill__icon" aria-hidden="true">JS</span>
+            <h3>JavaScript</h3>
+            <p>Interactions et dynamisation des interfaces web.</p>
+            <span class="tag">Développement web</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+    <section class="section" id="certifications" aria-labelledby="certifs-titre">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Certifications</p>
+          <h2 class="section__title" id="certifs-titre">Compétences validées</h2>
+        </div>
+
+        <ul class="cards cards--certs">
+
+          <li class="card cert glass reveal">
+            <figure class="cert__image">
+              <img src="assets/images/certificat-matlab-1.jpg"
+                   alt="Certificat MATLAB : langage MATLAB"
+                   loading="lazy" data-placeholder>
+              <div class="photo-frame__empty" aria-hidden="true">
+                <span>Certificat à ajouter</span>
+                <small>assets/images/certificat-matlab-1.jpg</small>
+              </div>
+            </figure>
+            <h3>Certification MATLAB : Langage MATLAB</h3>
+            <p>Validation des connaissances du langage MATLAB.</p>
+            <p class="cert__meta">Date d'obtention : <em>à compléter</em></p>
+          </li>
+
+          <li class="card cert glass reveal">
+            <figure class="cert__image">
+              <img src="assets/images/certificat-matlab-2.jpg"
+                   alt="Certificat MATLAB : affichage et visualisation des signaux"
+                   loading="lazy" data-placeholder>
+              <div class="photo-frame__empty" aria-hidden="true">
+                <span>Certificat à ajouter</span>
+                <small>assets/images/certificat-matlab-2.jpg</small>
+              </div>
+            </figure>
+            <h3>Certification MATLAB : Affichage et visualisation des signaux</h3>
+            <p>Validation des compétences d'affichage et de visualisation de différents signaux avec MATLAB.</p>
+            <p class="cert__meta">Date d'obtention : <em>à compléter</em></p>
+          </li>
+
+          <li class="card cert glass reveal">
+            <figure class="cert__image">
+              <img src="assets/images/certificat-cisco.jpg"
+                   alt="Certificat Cisco"
+                   loading="lazy" data-placeholder>
+              <div class="photo-frame__empty" aria-hidden="true">
+                <span>Certificat à ajouter</span>
+                <small>assets/images/certificat-cisco.jpg</small>
+              </div>
+            </figure>
+            <h3>Certification Cisco : <em>intitulé exact à compléter</em></h3>
+            <p>Certification Cisco obtenue.</p>
+            <p class="cert__meta">Date d'obtention : <em>à compléter</em></p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= PROJETS ================= -->
+    <section class="section" id="projets" aria-labelledby="projets-titre">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Projets</p>
+          <h2 class="section__title" id="projets-titre">Mes réalisations</h2>
+          <p class="section__lead">Les cartes ci-dessous sont des espaces réservés : je les remplirai avec mes vrais projets.</p>
+        </div>
+
+        <ul class="cards cards--projects">
+
+          <!-- ★ Pour chaque projet : change le titre, l'image, la description, les technologies et les liens -->
+          <li class="card project glass reveal">
+            <div class="project__image">
+              <img src="assets/images/projet-1.jpg" alt="Aperçu du projet 1" loading="lazy" data-placeholder>
+              <div class="photo-frame__empty" aria-hidden="true">
+                <span>Image du projet</span>
+                <small>assets/images/projet-1.jpg</small>
+              </div>
+            </div>
+            <div class="project__body">
+              <span class="badge badge--red">Espace réservé</span>
+              <h3>Nom du projet 1</h3>
+              <p>Description du projet  : objectif, fonctionnalités, ce que j'ai appris.</p>
+              <ul class="tags" aria-label="Technologies utilisées">
+                <li>Technologie</li><li>Technologie</li>
+              </ul>
+              <div class="project__links">
+                <a href="#" class="btn btn--small btn--primary">Découvrir le projet</a>
+                <a href="https://github.com/" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="card project glass reveal">
+            <div class="project__image">
+              <img src="assets/images/projet-2.jpg" alt="Aperçu du projet 2" loading="lazy" data-placeholder>
+              <div class="photo-frame__empty" aria-hidden="true">
+                <span>Image du projet</span>
+                <small>assets/images/projet-2.jpg</small>
+              </div>
+            </div>
+            <div class="project__body">
+              <span class="badge badge--red">Espace réservé</span>
+              <h3>Nom du projet 2</h3>
+              <p>Description du projet  : objectif, fonctionnalités, ce que j'ai appris.</p>
+              <ul class="tags" aria-label="Technologies utilisées">
+                <li>Technologie</li><li>Technologie</li>
+              </ul>
+              <div class="project__links">
+                <a href="#" class="btn btn--small btn--primary">Découvrir le projet</a>
+                <a href="https://github.com/" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="card project glass reveal">
+            <div class="project__image">
+              <img src="assets/images/projet-3.jpg" alt="Aperçu du projet 3" loading="lazy" data-placeholder>
+              <div class="photo-frame__empty" aria-hidden="true">
+                <span>Image du projet</span>
+                <small>assets/images/projet-3.jpg</small>
+              </div>
+            </div>
+            <div class="project__body">
+              <span class="badge badge--red">Espace réservé</span>
+              <h3>Nom du projet 3</h3>
+              <p>Description du projet  : objectif, fonctionnalités, ce que j'ai appris.</p>
+              <ul class="tags" aria-label="Technologies utilisées">
+                <li>Technologie</li><li>Technologie</li>
+              </ul>
+              <div class="project__links">
+                <a href="#" class="btn btn--small btn--primary">Découvrir le projet</a>
+                <a href="https://github.com/" class="btn btn--small btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CENTRES D'INTÉRÊT ================= -->
+    <section class="section" id="interets" aria-labelledby="interets-titre">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Centres d'intérêt</p>
+          <h2 class="section__title" id="interets-titre">Ce que j'aimerais approfondir</h2>
+          <p class="section__lead">Des domaines qui m'attirent et dans lesquels je souhaite continuer à apprendre.</p>
+        </div>
+
+        <ul class="cards cards--interests">
+          <li class="card interest glass reveal"><h3>Développement logiciel</h3><p>Concevoir des applications utiles et bien structurées.</p></li>
+          <li class="card interest glass reveal"><h3>Programmation</h3><p>Approfondir la logique, l'algorithmique et la qualité du code.</p></li>
+          <li class="card interest glass reveal"><h3>Bases de données</h3><p>Organiser, interroger et exploiter les données.</p></li>
+          <li class="card interest glass reveal"><h3>Intelligence artificielle</h3><p>Découvrir les principes et les usages de l'IA.</p></li>
+          <li class="card interest glass reveal"><h3>Cybersécurité</h3><p>Comprendre comment protéger les systèmes et les données.</p></li>
+          <li class="card interest glass reveal"><h3>Réseaux informatiques</h3><p>Comprendre le fonctionnement des échanges entre machines.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact" aria-labelledby="contact-titre">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section__title" id="contact-titre">Échangeons ensemble</h2>
+          <p class="section__lead">Stage, collaboration, question : n'hésitez pas à me contacter.</p>
+        </div>
+
+        <div class="contact__grid">
+
+          <!-- Coordonnées : ★ remplace les valeurs « à compléter » -->
+          <div class="contact__info glass reveal">
+            <h3>Mes coordonnées</h3>
+            <ul class="contact__list">
+              <li><span>E-mail</span><a href="mailto:aliouattara1611@gmail.com">aliouattara1611@gmail.com</a></li>
+              <li><span>LinkedIn</span><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">Lien LinkedIn</a></li>
+              <li><span>GitHub</span><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Lien GitHub</a></li>
+            </ul>
+          </div>
+
+          <!-- Formulaire : validé côté navigateur par JavaScript -->
+          <form class="contact__form glass reveal" id="contact-form" novalidate>
+            <div class="field">
+              <label for="nom">Nom</label>
+              <input type="text" id="nom" name="nom" autocomplete="name" required aria-describedby="nom-erreur">
+              <p class="field__error" id="nom-erreur" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="email">Adresse e-mail</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-erreur">
+              <p class="field__error" id="email-erreur" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="sujet">Sujet</label>
+              <input type="text" id="sujet" name="sujet" required aria-describedby="sujet-erreur">
+              <p class="field__error" id="sujet-erreur" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-erreur"></textarea>
+              <p class="field__error" id="message-erreur" role="alert"></p>
+            </div>
+
+            <button type="submit" class="btn btn--success">Envoyer le message</button>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__name">ALI OUATTARA</p>
+      <nav aria-label="Navigation du pied de page">
+        <ul class="footer__links">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer__copy">© <span id="year">2026</span> ALI OUATTARA. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button class="to-top" id="to-top" type="button" aria-label="Remonter en haut de la page">↑</button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
